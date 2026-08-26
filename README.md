@@ -4,14 +4,14 @@
 
 **FIRE: Factuality Informed Multi-Agent REasoning Framework**
 
-[![EMNLP 2026](https://img.shields.io/badge/EMNLP-2026-blue)](PAPER_URL)
-[![Paper](https://img.shields.io/badge/Paper-EMNLP%202026-red)](PAPER_URL)
-[![Dataset](https://img.shields.io/badge/🤗%20Dataset-FactualCS-yellow)](DATASET_URL)
+[![EMNLP 2026](https://img.shields.io/badge/EMNLP-2026-blue)](https://arxiv.org/abs/2608.23152)
+[![Paper](https://img.shields.io/badge/Paper-EMNLP%202026-red)](https://arxiv.org/abs/2608.23152)
+[![Dataset](https://img.shields.io/badge/🤗%20Dataset-FactualCS-yellow)]([DATASET_URL](https://huggingface.co/datasets/Aswini123/FactualCS))
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 
 **Accepted at EMNLP 2026 Main Conference**
 
-[Paper](PAPER_URL) | [Dataset](DATASET_URL)
+[Paper](https://arxiv.org/abs/2608.23152) | [Dataset](https://huggingface.co/datasets/Aswini123/FactualCS)
 
 </div>
 
@@ -101,7 +101,7 @@ The released implementation is configured primarily for CUDA-enabled GPUs. Make 
 
 The **FactualCS** dataset used in the paper is available on Hugging Face:
 
-**🤗 [Download FactualCS](DATASET_URL)**
+**🤗 [Download FactualCS](https://huggingface.co/datasets/Aswini123/FactualCS)**
 
 After downloading the dataset, place the splits inside the `dataset/` directory:
 
@@ -325,8 +325,8 @@ Please update these values according to your local environment if necessary.
 Once the dataset is available, the complete setup is:
 
 ```bash
-git clone GITHUB_REPOSITORY_URL
-cd FIRE
+git clone https://github.com/C0mRD/Counter_with_evidence
+cd counter_with_evidence
 
 python -m venv fire-env
 source fire-env/bin/activate
@@ -363,26 +363,27 @@ For the complete methodology, hyperparameter choices, baseline configurations, a
 
 **EMNLP 2026 Main Conference**
 
-📄 Paper: [PAPER_URL](PAPER_URL)
+📄 Paper: [PAPER_URL](https://arxiv.org/abs/2608.23152)
 
-🤗 Dataset: [DATASET_URL](DATASET_URL)
+🤗 Dataset: [DATASET_URL](https://huggingface.co/datasets/Aswini123/FactualCS)
 
 ---
 
 ## Citation
 
-If you find FIRE or FactualCS useful in your research, please cite our paper:
+If you find FIRE and FactualCS useful in your research, please cite our paper:
 
 ```bibtex
-@inproceedings{fire2026,
-    title     = {Counter with Evidence! A Multi-Agent Memory Efficient Reasoning Framework for Hate Category Informed Counterspeech Generation},
-    author    = {AUTHOR_LIST},
-    booktitle = {Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
-    year      = {2026}
+@misc{nath2026counterevidencemultiagentmemory,
+      title={Counter with Evidence! A Multi-Agent Memory Efficient Reasoning Framework for Hate Category Informed Counterspeech Generation}, 
+      author={Sujoy Nath and Aswini Kumar and Tanmoy Chakraborty},
+      year={2026},
+      eprint={2608.23152},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2608.23152}, 
 }
 ```
-
-The final BibTeX entry will be updated after publication.
 
 ---
 
