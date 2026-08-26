@@ -70,8 +70,8 @@ counter_with_evidence/
 Clone the repository:
 
 ```bash
-git clone GITHUB_REPOSITORY_URL
-cd FIRE
+git clone https://github.com/C0mRD/Counter_with_evidence
+cd counter_with_evidence
 ```
 
 We recommend creating a virtual environment:
